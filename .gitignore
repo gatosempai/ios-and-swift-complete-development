@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+
+# Xcode user-specific state (local config, not shared)
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+*.moved-aside
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+
+# Build artifacts
+build/
+DerivedData/
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+.build/
+.swiftpm
+
+# IDE / editor local config
+.idea/
+.vscode/
