@@ -2,6 +2,9 @@
 <Workspace
    version = "1.0">
    <FileRef
+      location = "group:Section 2 Xcode Storyboards and Interface/Section 2 Xcode Storyboards and Interface.xcodeproj">
+   </FileRef>
+   <FileRef
       location = "group:Hello World/Hello World.xcodeproj">
    </FileRef>
 </Workspace>
