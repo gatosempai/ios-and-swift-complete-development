@@ -7,6 +7,9 @@
 	objects = {
 
 /* Begin PBXFileReference section */
+		F73A605930BBB11C00DCDAEB /* I am Rich.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = "I am Rich.xcodeproj"; sourceTree = "<group>"; };
+		F73A60B430BBC61900DCDAEB /* I Am Poor.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = "I Am Poor.xcodeproj"; sourceTree = "<group>"; };
+		F73A60C330BBC61900DCDAEB /* I Am Poor.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = "I Am Poor.xcodeproj"; path = "Section 2 Xcode Storyboards and Interface/I Am Poor/I Am Poor.xcodeproj"; sourceTree = "<group>"; };
 		F7DDF42A303E7E1C00F5A7A0 /* Section 2 Xcode Storyboards and Interface.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Section 2 Xcode Storyboards and Interface.app"; sourceTree = BUILT_PRODUCTS_DIR; };
 		F7DDF463303E7E7800F5A7A0 /* I am Rich.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; name = "I am Rich.xcodeproj"; path = "Section 2 Xcode Storyboards and Interface/I am Rich/I am Rich.xcodeproj"; sourceTree = "<group>"; };
 		F7DDF470303E7E7900F5A7A0 /* I am Rich.xcodeproj */ = {isa = PBXFileReference; lastKnownFileType = "wrapper.pb-project"; path = "I am Rich.xcodeproj"; sourceTree = "<group>"; };
@@ -44,12 +47,43 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		F73A604E30BBB11C00DCDAEB /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				F7DDF470303E7E7900F5A7A0 /* I am Rich.xcodeproj */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+		F73A606230BBB11C00DCDAEB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F73A60B630BBC61900DCDAEB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F73A60C430BBC61900DCDAEB /* Products */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
 		F7DDF421303E7E1C00F5A7A0 = {
 			isa = PBXGroup;
 			children = (
+				F73A60C330BBC61900DCDAEB /* I Am Poor.xcodeproj */,
 				F7DDF463303E7E7800F5A7A0 /* I am Rich.xcodeproj */,
 				F7DDF42C303E7E1C00F5A7A0 /* Section 2 Xcode Storyboards and Interface */,
 				F7DDF42B303E7E1C00F5A7A0 /* Products */,
+				F73A604E30BBB11C00DCDAEB /* Recovered References */,
 			);
 			sourceTree = "<group>";
 		};
@@ -129,12 +163,24 @@
 			projectDirPath = "";
 			projectReferences = (
 				{
+					ProductGroup = F73A60B630BBC61900DCDAEB /* Products */;
+					ProjectRef = F73A60B430BBC61900DCDAEB /* I Am Poor.xcodeproj */;
+				},
+				{
+					ProductGroup = F73A60C430BBC61900DCDAEB /* Products */;
+					ProjectRef = F73A60C330BBC61900DCDAEB /* I Am Poor.xcodeproj */;
+				},
+				{
 					ProductGroup = F7DDF472303E7E7900F5A7A0 /* Products */;
 					ProjectRef = F7DDF470303E7E7900F5A7A0 /* I am Rich.xcodeproj */;
 				},
 				{
 					ProductGroup = F7DDF464303E7E7800F5A7A0 /* Products */;
 					ProjectRef = F7DDF463303E7E7800F5A7A0 /* I am Rich.xcodeproj */;
+				},
+				{
+					ProductGroup = F73A606230BBB11C00DCDAEB /* Products */;
+					ProjectRef = F73A605930BBB11C00DCDAEB /* I am Rich.xcodeproj */;
 				},
 			);
 			projectRoot = "";
